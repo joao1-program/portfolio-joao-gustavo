@@ -1,0 +1,16 @@
+{
+  "name": "portfolio-joao-gustavo",
+  "version": "1.0.0",
+  "description": "Portfolio João Gustavo - Video Editor & Motion Designer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "video-editor",
+    "motion-designer"
+  ],
+  "author": "João Gustavo",
+  "license": "ISC"
+}
